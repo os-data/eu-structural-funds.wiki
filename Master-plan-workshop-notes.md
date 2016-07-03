@@ -1,52 +1,41 @@
-# Cohesion funds
+# July 1 2016 Workshop
 
 ## People
 
-__Balazs Hungary__ 
+- __Balazs Hungary__ 
     - follow the money
     - front-end POC underway
-
-__Christian__ 
+- __Christian__ 
     - Getting the data verified 
-
-__Tim__
+- __Tim__
     - Starting his bachelor in computing at TU
     - interested in data science and ML
+- __Anna__ did wonderfully
+- __Benjamin__ Came in late
+- __Monisha__ is Canadian. Canadians are not like Americans. It's Canada day today. Yeah.
+- __Paul__ Ozzie
+- __Loic__ with umlaut
 
-__Anna__ did wonderfully
-
-__Benjamin__ Came in late
-
-__Monisha__ is Canadian. Canadians are not like Americans. It's Canada day today. Yeah.
-
-__Paul__ Ozzie
-
-__loic__ with umlaut
-
-### Status Quo
+## Status Quo
 
 - list of leads and hunches
 - list of interested journalists
 - frontend hungary
-
 - Grant applications
     + ESJ
     + Google DNF pilot pending
     + bigger fundds
-
 - Data
     + England scraped
     + FOIA Berlin
     + Denmark
     + Github repo: 10 countries 
-
 - Spatial data 
     + what level of aggregation?
     + we have it to individual transaction by law
     + some countries release the bare minimum, some more
     + lots of advocacy to do / outreach 
     + FOIA + lawyer
-
 - Pilots
     + go and find interested journalists
     + start with countries with data
@@ -81,7 +70,6 @@ __loic__ with umlaut
 - A sweet and savoury scandal => news
 - A systems perspective on money flow => book
 
-
 ## 4 clusters of ideas
 
 * impact (ultimate philosophical goals)
@@ -89,7 +77,9 @@ __loic__ with umlaut
 * interface/front-end
 * stories
 
-Combine data with other data
+## Random notes:
+
+__Combine data with other data__
 - electoral data
 - per capita
 - sociology is difficult (going below the national level is difficult) 
