@@ -22,7 +22,7 @@ data/de/DE3         # Source folder for Berlin
 
 You can find the correspondance between geocodes and human readable names in `geocodes.nuts.csv` (which you can view [directly in Github]()). 
 
-## 3. Describe and/or extractthe data
+## 3. Describe and/or extract the data
 
 ### Extract
 
