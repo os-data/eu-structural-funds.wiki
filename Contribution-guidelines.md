@@ -38,7 +38,7 @@ Last, __name__ your datapackage by year. So if your dataset covers 2013 and 2014
 
 ```
 README.md                      
-original_raw_data_filename.xlsx            
+original_raw_data_filename.xlsx      # If you managed to download the data  
 more_useful_information.pdf          # Optional
 2013.2014.raw.json                   # Describes and points to the .xlsx file
 ```
