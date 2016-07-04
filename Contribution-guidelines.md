@@ -6,7 +6,7 @@ This page is a step by step guide through the processing pipeline, building on B
 
 By law, publicly released data should include the following fields: 
 
-![Fields](https://github.com/os-data/eu-structural-funds/blob/master/ressources/fields.official.png "Required fields")
+![Fields](https://github.com/os-data/eu-structural-funds/blob/master/resources/images/fields.official.png "Required fields")
 
 That's probably not the case so we have looser constraints. Check your dataset against [fields.official.yaml ](https://github.com/os-data/eu-structural-funds/blob/master/fields.official.yaml). If some of the `required` fields are missing, please raise an issue and consider [filing an FOAI](https://www.asktheeu.org).
 
