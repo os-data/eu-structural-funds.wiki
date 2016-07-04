@@ -55,7 +55,7 @@ __Categories__: Part of the clean-up process is to identify columns that contain
 
 ## 6. Make a fiscal datapackage
 
-__You're done!__ In the previous step, you brought your dataset in compliance with the [fiscal datapackage specifications](http://fiscal.dataprotocols.org/). That was the whole point. Your dataset columns should now match the schema defined in `datapackage.template.fiscal.json`. And since the meta-information is the same as for the raw datapackage, a robot can come along, generate a fiscal datapackage called `2013.2014.fiscal.json`, verifiy that all is okay and upload everthing into [Open-Spending](http://next.openspending.org) for you.
+__You're done!__ In the previous step, you brought your dataset in compliance with the [fiscal datapackage specifications](http://fiscal.dataprotocols.org/). That was the whole point. Your dataset columns should now match the schema defined in `datapackage.template.fiscal.json`. And since the meta-information is the same as for the raw datapackage, a robot can come along, generate a fiscal datapackage called `2013.2014.fiscal.json`, verifiy that all is okay and upload everthing into [Open-Spending](http://next.openspending.org) for you... something like that...
 
 
 
