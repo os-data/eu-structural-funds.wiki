@@ -43,7 +43,7 @@ more_useful_information.pdf          # Optional
 2013.2014.raw.json                   # Points to .xlsx but could point online
 ```
 
-## 5. Transform the data
+## 4. Transform the data
 
 A great tool for data wrangling seems to be [Open-Refine](http://openrefine.org/) but Excel might suffice in some cases. Please try to document the crazy things your did to your data in the `README.md`, especially if it's crazy. Leaving breadcrumbs of intermediate steps also improves tracability. If you do so, it would be nice to stick to `csv` and use the following convention:
 
@@ -55,7 +55,7 @@ original_raw_data_filename.3.csv
 
 __Categories__: Part of the clean-up process is to identify columns that contain categories common across all datasets. The list of these columns is in `codelist.yaml`. There's probably translation involved and maybe even reconciliation (the same category spellt in different ways).
 
-## 6. Make a fiscal datapackage
+## 5. Make a fiscal datapackage
 
 __You're done!__ In the previous step, you brought your dataset in compliance with the [fiscal datapackage specifications](http://fiscal.dataprotocols.org/). That was the whole point. Your dataset columns should now match the schema defined in `datapackage.template.fiscal.json`. And since the meta-information is the same as for the raw datapackage, a robot can come along, generate a fiscal datapackage called `2013.2014.fiscal.json`, verifiy that all is okay and upload everthing into [Open-Spending](http://next.openspending.org) for you... something like that...
 
