@@ -22,15 +22,17 @@ data/de/DE3         # Source folder for Berlin
 
 You can find the correspondance between geocodes and human readable names in `geocodes.nuts.csv` (which you can view [directly in Github]()). 
 
-## 3. Extract the data
+## 3. Describe and/or extractthe data
+
+### Extract
 
 If the dataset is easily accessible, download it. If not, scrape it. If you can't, document your findings in the `README.md` and file an issue. Someone else will do the scraping. Feel free to add any extra documents that might be useful in the folder. 
 
-## 4. Describe the dataset
-
 Once you've downloaded the data, please __avoid modifying__ the file. Don't rename it. Don't clean it. Don't change it's format. Just dump it as you found it. 
 
-Next, __describe__ your raw data using the [datapackage](http://specs.frictionlessdata.io/data-packages/) specification. It's the simplest [Frictionless-Data]() format in store. You can copy the `datapackage.template.raw.json` file into the source folder, modify it, and then [validate it online](https://github.com/okfn/datapackage-validate). Or you can use the [data packager webinterface](http://datapackagist.okfnlabs.org/), but please include all the fields defined in the template.
+### Describe
+
+Whether you've managed to download your dataset or not, __describe__ your raw data using the [datapackage](http://specs.frictionlessdata.io/data-packages/) specification. It's the simplest [Frictionless-Data]() format in store. You can copy the `datapackage.template.raw.json` file into the source folder, modify it, and then [validate it online](https://github.com/okfn/datapackage-validate). Or you can use the [data packager webinterface](http://datapackagist.okfnlabs.org/), but please include all the fields defined in the template.
 
 Last, __name__ your datapackage by year. So if your dataset covers 2013 and 2014, your filename will be called `2013.2014.raw.json`. Okay, so by now, you've probably got a folder that looks like this:
 
