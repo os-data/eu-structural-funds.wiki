@@ -34,6 +34,6 @@ First, copy and paste the [`source.description.yaml`](https://github.com/os-data
 
 This is the main part. This step involves research. Fill in the template file as best you can.If you have any questions, please ask them in the [Slack Source Squad channel](https://alleusubsidydata.slack.com/messages/source-squad/). 
 
-### Step 5: Provide feedback
+### Step 6: Provide feedback
 
 The sourcing protocol, especially the `source.description.yaml` file is a work in progress. If you have any suggestions, feedback, complaints, please write a comment in [issue #97](https://github.com/os-data/eu-structural-funds/issues/97).
