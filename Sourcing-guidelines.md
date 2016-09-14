@@ -30,10 +30,11 @@ data/de/DE3         # Source folder for Berlin
 
 First, copy and paste the [`source.description.yaml`](https://github.com/os-data/eu-structural-funds/blob/master/specifications/source.description.yaml) template file inside your country or regional folder. The easiest way to do that is to 
 
-1. click on the [*raw* button](https://github.com/os-data/eu-structural-funds/raw/master/specifications/source.description.yaml) to copy the contents
+1. open the [raw file contents](https://github.com/os-data/eu-structural-funds/raw/master/specifications/source.description.yaml) to copy the contents
 2. create a new file on your branch with exactly the same name
 3. edit the file directly online (the pencil icon)
 4. paste the template contents inside
+5. modify the template to your liking
 
 ### Step 5: describe the data source
 
