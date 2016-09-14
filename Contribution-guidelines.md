@@ -1,5 +1,7 @@
 # Contribution guidelines
 
+WARNING: These guidelines are outdated. For sourcing guidelines, go to the [sourcing page](https://github.com/os-data/eu-structural-funds/wiki/Sourcing-guidelines)
+
 This page is a step by step guide through the processing pipeline, building on Bela's work so far and the workshop held on July 1 2016... I hope it will simplify the onboarding process for contributors. Following common guidelines will also make it easier for people (and scripts) to pick up where others have left off. 
 
 ## 1. Source the dataset
