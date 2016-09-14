@@ -32,7 +32,7 @@ First, copy and paste the [`source.description.yaml`](https://github.com/os-data
 
 ### Step 5: Describe the data source
 
-This is the main part. This step involves research. Fill in the template file as best you can.If you have any questions, please ask them in the [Slack Source Squad channel](https://alleusubsidydata.slack.com/messages/source-squad/). If yo
+This is the main part. This step involves research. Fill in the template file as best you can.If you have any questions, please ask them in the [Slack Source Squad channel](https://alleusubsidydata.slack.com/messages/source-squad/). 
 
 ### Step 5: Provide feedback
 
