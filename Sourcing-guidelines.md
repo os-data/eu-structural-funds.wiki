@@ -28,12 +28,12 @@ data/de/DE3         # Source folder for Berlin
 ```
 ### Step 4: Copy paste the description file
 
-First, copy and paste the [`source.description.yaml`](https://github.com/os-data/eu-structural-funds/blob/master/specifications/source.description.yaml) file inside your country or regional folder. 
+First, copy and paste the [`source.description.yaml`](https://github.com/os-data/eu-structural-funds/blob/master/specifications/source.description.yaml) template file inside your country or regional folder. 
 
 ### Step 5: Describe the data source
 
-This is the main part. This step involves research. Fill in the file as best you can.If you have any questions, please ask them in the [Slack Source Squad channel](https://alleusubsidydata.slack.com/messages/source-squad/). If yo
+This is the main part. This step involves research. Fill in the template file as best you can.If you have any questions, please ask them in the [Slack Source Squad channel](https://alleusubsidydata.slack.com/messages/source-squad/). If yo
 
 ### Step 5: Provide feedback
 
-The sourcing protocol, especially the `source.description.yaml` file is a work in progress. If you have any suggestions, feedback, complaints, please write a comment in issue #97 called [Feedback on the sourcing process](https://github.com/os-data/eu-structural-funds/issues/97).
+The sourcing protocol, especially the `source.description.yaml` file is a work in progress. If you have any suggestions, feedback, complaints, please write a comment in [issue #97](https://github.com/os-data/eu-structural-funds/issues/97).
