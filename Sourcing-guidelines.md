@@ -4,6 +4,8 @@
 
 The goal of the sourcing step is not to download the data, rather to **describe** it. 
 
+## Basic steps
+
 ### Step 1: create a new GitHub branch
 
 Create a new branch from master. If you don't know what I'm taking about, watch Bela's videos: 
