@@ -17,7 +17,7 @@ Create a new branch from master. If you don't know what I'm taking about, watch 
 
 Go to the [issue tracker](https://github.com/os-data/eu-structural-funds/issues?utf8=%E2%9C%93&q=is%3Aissue%20is%3Aopen%20label%3Asourcing) and assign yourself the relevant issue.
 
-### Step 3: create a regional dataset folder (if necessary)
+### Step 3: create a regional folder (if necessary)
 
 Most of the source folders have been created already. If a regional folder is missing, make sure you use *NUTS* nomenclature found on [Eurostat](http://ec.europa.eu/eurostat/portal/page/portal/nuts_nomenclature/introduction). All you can find the codes in the `geography` folder in the file [`geocodes.nuts.csv`](https://github.com/os-data/eu-structural-funds/blob/master/geography/geocodes.nuts.csv). For example:
 
