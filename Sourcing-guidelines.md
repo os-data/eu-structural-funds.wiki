@@ -42,4 +42,4 @@ This is the main part. This step involves research. Fill in the template file as
 
 ### Step 6: provide feedback
 
-The sourcing protocol, especially the `source.description.yaml` file is a work in progress. If you have any suggestions, feedback, complaints, please write a comment in [issue #97](https://github.com/os-data/eu-structural-funds/issues/97).
+The sourcing protocol, especially the `source.description.v3.yaml` file is a work in progress. If you have any suggestions, feedback, complaints, please write a comment in [issue #97](https://github.com/os-data/eu-structural-funds/issues/97).
