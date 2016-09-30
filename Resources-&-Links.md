@@ -2,7 +2,7 @@
 
 The first introduction to the European Structural and Cohesion Funds is given in this [tutorial: money & EU](link)
 
-[Presentation] ()
+[Presentation] (https://github.com/os-data/eu-structural-funds/blob/master/resources/Opening%20European%20Funds%20-%20details%20.pptx)
 
 
 In this tutorial we listed the following links:
