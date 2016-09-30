@@ -6,7 +6,7 @@ We will together bring All EU Subsidy Data in one place & Find Stories!
 
 
 On the right side you find:
-Video's and Tutorials
-Presentations, blogs, materials
-List of helpful links
-Q&A
+* Video's and Tutorials
+* Presentations, blogs, materials
+* List of helpful links
+* Q&A
