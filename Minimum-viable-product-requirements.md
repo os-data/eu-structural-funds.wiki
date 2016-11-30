@@ -13,7 +13,7 @@ All datasets should have the following set of fields:
 - `beneficiary_country_code` (string, codelist)
 - `beneficiary_nuts_code` (string, codelist)
 
-* cleaned = parsed, casted and verified
+(*) cleaned = parsed, casted and verified
 
 ## Back-end
 
