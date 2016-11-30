@@ -12,7 +12,9 @@ Theme
 theme_name will refer to the EU’s 11 objectives: 
     Smart Growth
 1. Strengthening research, technological development and innovation
+
 2. Enhancing access to, and use and quality of information and communication   technologies (ICT)
+
 3. Enhancing the competitiveness of small and medium-sized enterprises (SMEs)
 Sustainable Growth
 4. Supporting the shift towards a low-carbon economy in all sectors
