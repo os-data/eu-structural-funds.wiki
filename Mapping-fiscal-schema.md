@@ -17,15 +17,24 @@ theme_name will refer to the EU’s 11 objectives:
 
 3. Enhancing the competitiveness of small and medium-sized enterprises (SMEs)
 Sustainable Growth
+
 4. Supporting the shift towards a low-carbon economy in all sectors
+
 5. Promoting climate change adaptation, risk prevention and management
+
 6. Preserving and protecting the environment and promoting resource efficiency
 Inclusive Growth 
+
 7. Promoting sustainable transport and removing bottlenecks in key network infrastructures
+
 8. Promoting sustainable and quality employment and supporting labour mobility
+
 9. Promoting social inclusion, combating poverty and any discrimination
+
 10. Investing in education, training and vocational training for skills and lifelong learning
+
 11. Enhancing institutional capacity of public authorities and stakeholders and efficient public administration
+
 theme code would be something like: TO1 (for the First Thematic Objective)
 sometimes the content of the files does not really fit any of these things, but is still closest to the “theme_name” category - then it will be mapped accordingly 
 
