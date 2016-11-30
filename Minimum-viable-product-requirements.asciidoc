@@ -1,23 +1,27 @@
-# MVP requirements
-
 ## Fields
 
 All datasets should have the following set of fields:
 
-- `beneficiary_name` (raw string)
-- `funding_period_number` (category)
-- `cci_program_code` (category)
-- `project_name` (raw string)
-- `total_amount` (casted, 
-- `starting_date`
-- `beneficiary_country_code`
-- `beneficiary_nuts_code` (
-- `fund_name` (codelist)
+- `beneficiary_name` (string, raw)
+- `funding_period_number` (string, codelist)
+- `cci_program_code` (string, codelist)
+- `project_name` (string, raw)
+- `total_amount` (number, cleaned*) 
+- `year` (date, cleaned*)
+- `starting_date` (date, cleaned*)
+- `beneficiary_country_code` (string, codelist)
+- `beneficiary_nuts_code` (string, codelist)
+- `fund_name` (string, codelist)
+
+* cleaned = parsed, casted and verified
 
 ## Back-end
 
 The above data should be available on [Open-Spending](http://next.openspending.org) as:
 
-1. Individual datasets (data as `.csv` and metadata as `.json`)
-2. Unified dataset: data as (`.csv` and metadata as `.json`)
+1. Individual datasets (`.csv` data and `.json` datapackage)
+2. Unified dataset (`.csv` data and `.json` datapackage)
+
+## Front-end
+
 
